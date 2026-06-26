@@ -2,6 +2,8 @@
 
 A simple QR code generator built with React and Vite.
 
+🌐 [Live Demo](https://qr-generator-snowy-gamma.vercel.app)
+
 ## Features
 
 - Generate QR codes from text or URLs
